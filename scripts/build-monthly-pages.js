@@ -132,6 +132,7 @@ const NETWORK_BAR = `
     <a href="https://etftotalreturns.com/" class="site-pill">📊 ETFTotalReturns.com</a>
     <a href="https://topdividendtools.com/" class="site-pill">🛠️ TopDividendTools.com</a>
     <a href="https://topetfs.com/" class="site-pill">📰 TopETFs.com</a>
+    <a href="https://everythingetfs.com/" class="site-pill">🌐 EverythingETFs.com</a>
   </div>
 </div>`;
 
