@@ -98,8 +98,8 @@
   <url><loc>https://monthlyetfs.com/schp-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/cshi-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/qdpl-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/divo-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/sphd-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/divo-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/sgov-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/vflo-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/dgrw-monthly-dividend.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -224,6 +224,16 @@
   <url><loc>https://monthlyetfs.com/etf/tmgn/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tmgn/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tmgn/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/xlei/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/svol/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/svol/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/svol/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -244,6 +254,16 @@
   <url><loc>https://monthlyetfs.com/etf/xqqi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/xqqi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/xqqi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/pdi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/spyt/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/spyt/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/spyt/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -264,26 +284,6 @@
   <url><loc>https://monthlyetfs.com/etf/qqqt/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qqqt/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qqqt/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/xlei/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/pdi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tdaq/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tdaq/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tdaq/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -334,6 +334,16 @@
   <url><loc>https://monthlyetfs.com/etf/drky/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/drky/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/drky/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qvol/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tpry/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tpry/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tpry/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -354,16 +364,6 @@
   <url><loc>https://monthlyetfs.com/etf/xspi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/xspi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/xspi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qvol/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/sioo/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/sioo/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/sioo/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -384,16 +384,6 @@
   <url><loc>https://monthlyetfs.com/etf/qusa/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qusa/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qusa/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/omah/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/acky/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/acky/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/acky/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -404,6 +394,16 @@
   <url><loc>https://monthlyetfs.com/etf/acky/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/acky/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/acky/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/omah/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/spuc/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/spuc/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/spuc/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -574,16 +574,16 @@
   <url><loc>https://monthlyetfs.com/etf/ovq/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/ovq/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/ovq/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/ryld/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/wtpi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/xyld/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/xyld/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/xyld/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -604,6 +604,16 @@
   <url><loc>https://monthlyetfs.com/etf/gpiq/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/gpiq/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/gpiq/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/ryld/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tylg/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tylg/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tylg/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -644,16 +654,6 @@
   <url><loc>https://monthlyetfs.com/etf/qdvo/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qdvo/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qdvo/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/nihi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tpay/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tpay/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/tpay/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -674,6 +674,16 @@
   <url><loc>https://monthlyetfs.com/etf/qylg/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qylg/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qylg/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/nihi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/ovl/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/ovl/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/ovl/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -704,6 +714,16 @@
   <url><loc>https://monthlyetfs.com/etf/ovf/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/ovf/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/ovf/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/qqa/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/foxy/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/foxy/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/foxy/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -724,16 +744,6 @@
   <url><loc>https://monthlyetfs.com/etf/hcow/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/hcow/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/hcow/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/qqa/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/fthi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/fthi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/fthi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -764,16 +774,6 @@
   <url><loc>https://monthlyetfs.com/etf/gpix/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/gpix/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/gpix/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/vooy/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/bali/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/bali/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/bali/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -784,6 +784,16 @@
   <url><loc>https://monthlyetfs.com/etf/bali/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/bali/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/bali/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/vooy/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qqqh/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qqqh/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qqqh/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -1034,16 +1044,6 @@
   <url><loc>https://monthlyetfs.com/etf/schp/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/schp/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/schp/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/eggq/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/cshi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/cshi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/cshi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -1054,16 +1054,16 @@
   <url><loc>https://monthlyetfs.com/etf/cshi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/cshi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/cshi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/maxi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/eggq/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qdpl/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qdpl/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qdpl/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -1074,16 +1074,6 @@
   <url><loc>https://monthlyetfs.com/etf/qdpl/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qdpl/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qdpl/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://monthlyetfs.com/etf/divo/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/sphd/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/sphd/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/sphd/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -1094,6 +1084,26 @@
   <url><loc>https://monthlyetfs.com/etf/sphd/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/sphd/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/sphd/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/maxi/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/income-calculator</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/growth-of-10k</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/total-return-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/52-week-range</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/yield-rank</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/price-decay</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://monthlyetfs.com/etf/divo/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qsix/yield-trend</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qsix/dividend-history</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://monthlyetfs.com/etf/qsix/dividend-calendar</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
