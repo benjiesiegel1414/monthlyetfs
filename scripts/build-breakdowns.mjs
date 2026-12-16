@@ -113,6 +113,38 @@ async function yahoo(sym) {
   return { bars, divs };
 }
 
+// ───────────────────────── fresher dividends from the network file
+// Yahoo only shows a payout on or after its ex-date and rounds the amount. The network dividend file
+// (TopETFs repo: Nasdaq.com, issuer sites and hand-entered announcements) has declared payouts sooner
+// and to the exact cent, so its rows are laid over Yahoo's. If it can't be read, Yahoo alone is used.
+const NET_DIVS_URL = process.env.NET_DIVS_URL || 'https://raw.githubusercontent.com/benjiesiegel1414/topetfs/main/data/dividends.json';
+let NET_DIVS = null;
+async function netDivs() {
+  if (NET_DIVS) return NET_DIVS;
+  NET_DIVS = {};
+  try {
+    const r = await fetch(NET_DIVS_URL + '?t=' + Date.now());
+    if (r.ok) NET_DIVS = (await r.json()).funds || {};
+    console.log(`→ network dividend file: ${Object.keys(NET_DIVS).length} funds`);
+  } catch (e) { console.log('  network dividend file not available, using Yahoo only'); }
+  return NET_DIVS;
+}
+function mergeNetDivs(sym, y, net) {
+  const f = net[sym]; if (!f || !Array.isArray(f.rows) || !y.bars.length) return 0;
+  const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10); // Eastern, close enough
+  const exact = /nasdaq|issuer|declared/.test(f.src || '');
+  let n = 0;
+  for (const r of f.rows) {
+    const d = r[0], a = +r[1];
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d || '') || !(a > 0) || d > today || d < y.bars[0].d) continue;
+    const hit = y.divs.find(x => Math.abs(days(x.d, d)) <= 3);
+    if (hit) { if (exact && Math.abs(hit.a - a) / a <= 0.15 && hit.a !== a) { hit.a = a; n++; } }
+    else if (d >= addDays(today, -1100)) { y.divs.push({ d, a }); n++; }
+  }
+  if (n) y.divs.sort((p, q) => p.d < q.d ? -1 : 1);
+  return n;
+}
+
 // ───────────────────────── analytics
 function analyze(F) {
   const { bars } = F;
@@ -508,6 +540,7 @@ async function main() {
   const todo = funds.filter(f => !ONLY || ONLY.has(f.sym));
   for (const f of todo) {
     const y = await yahoo(f.sym);
+    if (y && y.bars.length >= 20) { try { mergeNetDivs(f.sym, y, await netDivs()); } catch (e) { console.log(`  ${f.sym}: network dividends skipped (${e.message})`); } }
     if (y && y.bars.length >= 20 && y.divs.length >= 1) { Object.assign(f, y); analyze(f); f.built = true; }
     else console.log(`  skip ${f.sym}: no price/dividend history`);
     if (!CACHE) await sleep(250);
