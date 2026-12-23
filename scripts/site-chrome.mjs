@@ -75,6 +75,7 @@ ${M(k)[1]}`;
     ["https://dividendprojection.com/", "🧮 DividendProjection"],
     ["https://topetfs.com/", "📰 TopETFs"],
     ["https://everythingetfs.com/", "🌐 EverythingETFs"],
+    ["https://everystocktool.com/", "🧰 EveryStockTool"],
   ];
   const footer = `${M("footer")[0]}
 <footer class="mx-foot">
