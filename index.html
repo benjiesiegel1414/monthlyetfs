@@ -64,7 +64,12 @@
         html, body{margin:0;padding:0;overflow-x:hidden !important;width:100%;position:relative}
         :root{--primary:#30776C;--light:#EEF1F1;--mid:#9BBCB6;--accent:#62A196;--gray:#C3C3C3}
         body{font-family:'Lato',Arial,sans-serif;background:var(--light);color:#333;display:flex;flex-direction:column;align-items:center;min-height:100vh;font-size:1rem}
-        header{background:var(--primary);padding:0;text-align:center;width:100%;box-shadow:0 2px 5px rgba(0,0,0,.3);background-image:url('https://www.transparenttextures.com/patterns/noise.png');background-blend-mode:overlay;cursor:pointer;position:sticky;top:0;z-index:10}
+        header{background:var(--primary);padding:0;text-align:center;width:100%;box-shadow:0 2px 5px rgba(0,0,0,.3);background-image:url('https://www.transparenttextures.com/patterns/noise.png');background-blend-mode:overlay;cursor:pointer;position:sticky;top:0;z-index:10;color:#fff;display:flex;justify-content:center;align-items:center;padding:10px 20px;box-sizing:border-box}
+        .logo{font-size:clamp(22px,6vw,36px);font-weight:900;line-height:1.15;padding:5px 0}
+        .header-pro-btn{position:absolute;right:20px;top:50%;transform:translateY(-50%);padding:8px 16px;background:linear-gradient(135deg,#FFD700,#FFA500);color:#16463f;font-weight:900;font-size:.85em;border:2px solid #FF8C00;border-radius:8px;text-decoration:none;cursor:pointer;transition:all .3s ease;box-shadow:0 4px 12px rgba(255,215,0,.4);letter-spacing:.5px;display:flex;align-items:center;gap:5px}
+        .header-pro-btn:hover{transform:translateY(-50%) scale(1.08);box-shadow:0 6px 18px rgba(255,215,0,.6);background:linear-gradient(135deg,#FFA500,#FFD700)}
+        .header-pro-btn:active{transform:translateY(-50%) scale(.98)}
+        @media(max-width:768px){.header-pro-btn{position:static;transform:none;margin:4px 0 5px;padding:6px 12px;font-size:.75em}.header-pro-btn:hover{transform:scale(1.08)}.header-pro-btn:active{transform:scale(.98)}header{flex-wrap:wrap;flex-direction:column}.logo{padding:2px 0}}
         
         .banner-img {
             max-width: 100%;
@@ -79,7 +84,7 @@
                 padding: 10px 0;
             }
             header {
-                padding: 10px 0;
+                padding: 8px 15px;
             }
         }
 
@@ -257,10 +262,11 @@
 </style><!--/mx:css-->
 </head>
 <body>
-<div class="content">
     <header onclick="location.reload()">
-        <img src="https://raw.githubusercontent.com/benjiesiegel1414/monthlyetfs/main/monthly2-croppedd.png" alt="MonthlyETFs.com Logo" class="banner-img">
+        <div class="logo">MonthlyETFs.com</div>
+        <a href="https://topdividendetfspro.com/" class="header-pro-btn" onclick="event.stopPropagation()">Go PRO! 🏆</a>
     </header>
+<div class="content">
 
     <div class="site-network-bar">
         <div class="site-network-track">
