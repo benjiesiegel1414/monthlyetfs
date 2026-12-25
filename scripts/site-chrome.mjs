@@ -165,6 +165,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   }
   let changed = 0;
   for (const f of files) {
+    if (path.basename(f) === "advertise.html") continue; // standalone media kit page, keeps its own layout
     const a = fs.readFileSync(f, "utf8"), b = applyChrome(a, year);
     if (a !== b) { fs.writeFileSync(f, b); changed++; }
   }
