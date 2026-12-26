@@ -27,7 +27,7 @@ const path = require('path');
 const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSscSF78pEGxi9Lcx2YHZjHHAkyy75b5Icb6A8nK2aehtmEq-xgpFPA7sQdkmZYKjkUdrtPL1SdMm62/pub?output=csv';
 const SITE = 'https://monthlyetfs.com';
 const OUT_DIR = process.env.OUT_DIR || path.join(__dirname, '..');
-const LOGO = 'https://raw.githubusercontent.com/benjiesiegel1414/monthlyetfs/main/monthly2-croppedd.png';
+const LOGO = '/monthlyetfs-logo.png';
 const OG_IMAGE = `${SITE}/month1222.jpg`;
 const GA4 = 'G-0KJ1FQ12N4';
 const ADSENSE = 'ca-pub-9929351005136304';
