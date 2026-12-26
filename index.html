@@ -6,6 +6,7 @@
   <meta name="robots" content="index, follow">
 
   <title>Top Monthly Dividend ETFs – MonthlyETFs.com</title>
+<link rel="preload" as="image" href="/monthlyetfs-logo.png">
   <meta name="description" content="Analyze the Top monthly dividend ETFs & High Yield ETFs for passive income. See all the best monthly dividend ETFs in one place. Discover dividend yields, ETF funds, to help you on your journey">
 
   <!-- FAVICONS -->
@@ -229,7 +230,13 @@
         .site-pill.current{background:var(--primary);color:#fff;cursor:default;}
         @media(min-width:1150px){.site-network-track{justify-content:center;}}
         /* ────────────────────────────────────── END SITE NETWORK BAR ────────────────────────────────────── */
-    </style>
+    
+/* header: logo left, Go PRO right (same format as TopDividendETFs) */
+.hdr-in{justify-content:space-between!important;max-width:1200px;margin:0 auto}
+.banner-img{height:52px!important;width:auto!important;max-width:64%!important}
+.header-pro-btn{padding:8px 16px!important;font-size:.9em!important}
+@media(max-width:600px){.banner-img{height:42px!important}.header-pro-btn{padding:6px 11px!important;font-size:.8em!important}}
+</style>
 <!--mx:css--><style>
 .mx-ovl{width:92%;max-width:1000px;margin:16px auto;display:flex;flex-direction:column;align-items:center;gap:6px;box-sizing:border-box}
 .mx-ovl a img{display:block;max-width:100%;height:auto;transition:transform .3s ease}
@@ -265,8 +272,8 @@
 <body>
     <header onclick="location.reload()">
         <div class="hdr-in">
-        <img src="https://raw.githubusercontent.com/benjiesiegel1414/monthlyetfs/main/monthly2-croppedd.png" alt="MonthlyETFs.com Logo" class="banner-img">
-        <a href="https://topdividendetfspro.com/" class="header-pro-btn" onclick="event.stopPropagation()" title="Top Dividend ETFs PRO">PRO 🏆</a>
+        <img src="/monthlyetfs-logo.png" alt="MonthlyETFs.com Logo" class="banner-img" width="640" height="160" fetchpriority="high" decoding="async">
+        <a href="https://topdividendetfspro.com/" class="header-pro-btn" onclick="event.stopPropagation()" title="Top Dividend ETFs PRO">Go PRO! 🏆</a>
         </div>
     </header>
 <div class="content">
