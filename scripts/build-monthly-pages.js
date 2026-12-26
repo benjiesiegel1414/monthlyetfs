@@ -275,6 +275,7 @@ ${extraJsonLd || ''}
 <header onclick="location.href='/'">
   <img src="${LOGO}" alt="MonthlyETFs.com Logo" class="banner-img">
 </header>
+<script src="/site-search.js"></script>
 ${NETWORK_BAR}`;
 }
 

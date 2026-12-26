@@ -1,5 +1,5 @@
-// Site-wide chrome for MonthlyETFs.com: OVL sponsor banner at the top and bottom of every page,
-// plus the network footer. Runs on every .html page (root and etf-images/) after the page builders,
+// Site-wide chrome for MonthlyETFs.com: the sticky header script (logo + search + Go PRO, /site-search.js),
+// the OVL sponsor banner at the top and bottom of every page, plus the network footer. Runs on every .html page (root and etf-images/) after the page builders,
 // so new pages and rebuilt pages always get it. Safe to run again and again (it replaces its own blocks).
 //   node scripts/site-chrome.mjs
 import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url";
@@ -110,6 +110,15 @@ ${M(k)[1]}`;
   <div class="mx-bottom"><span>© ${year} Dividend Empire LLC. All rights reserved.</span><span>Not financial advice. Data may be delayed or inaccurate.</span></div>
 </footer>
 ${M("footer")[1]}`;
+
+  // 1b. self-hosted logo, and the sticky header (logo + search + Go PRO) script right after the page's own header
+  html = html.split("https://raw.githubusercontent.com/benjiesiegel1414/monthlyetfs/main/monthly2-croppedd.png").join("/monthlyetfs-logo.png");
+  if (!/<script src="\/site-search\.js"/.test(html)) {
+    const h = html.search(/<\/header>/i), art = html.search(/<(article|main)\b/i);
+    let at = h > -1 && !(art > -1 && art < h) ? h + "</header>".length : -1;
+    if (at < 0) { const b = html.match(/<body[^>]*>/i); if (b) at = b.index + b[0].length; }
+    if (at > -1) html = html.slice(0, at) + '\n<script src="/site-search.js"></script>' + html.slice(at);
+  }
 
   // 2. styles
   if (has("css")) swap("css", css); else html = html.replace(/<\/head>/i, m => css + "\n" + m);
